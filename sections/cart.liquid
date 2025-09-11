@@ -6,7 +6,7 @@
 {% endcomment %}
 
 <h1>{{ 'cart.title' | t }}</h1>
-
+ 
 <form action="{{ routes.cart_url }}" method="post">
   <table>
     {% for item in cart.items %}
@@ -32,6 +32,11 @@
 {% schema %}
 {
   "name": "t:general.cart",
-  "settings": []
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.cart.settings.header"
+    }
+  ]
 }
 {% endschema %}
